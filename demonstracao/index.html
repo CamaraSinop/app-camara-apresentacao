@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Câmara de Sinop · Demonstração do aplicativo</title>
+<link rel="icon" href="icone.png">
+<style>
+:root{--navy:#0B2545;--green:#0E6A44;--bg:#F8FAFC;--muted:#475569;--line:#E2E8F0;--mint:#EAF8F0}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.faixa{background:#FFF4E5;color:#8A4B00;text-align:center;font-size:14px;padding:9px 16px}
+header{background:linear-gradient(165deg,#133A66,#0B2545 55%,#071A33);color:#fff;overflow:hidden}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding-top:64px;padding-bottom:64px}
+.marca{display:flex;gap:18px;align-items:center;margin-bottom:34px}
+.marca img{width:84px;height:84px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.marca strong{display:block;font-size:22px}
+.marca span{color:#C9D8EC;font-size:15px}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.06;letter-spacing:-1.5px;margin-bottom:20px}
+.hero p{font-size:19px;color:#C9D8EC;max-width:30em}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.botoes a{padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:600;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.botoes a:first-child{background:#14875A;border-color:#14875A}
+.botoes a:focus-visible,.galeria a:focus-visible{outline:3px solid #7FE0B0;outline-offset:3px}
+.celulares{display:flex;justify-content:center;align-items:flex-start}
+.fone{width:min(250px,46vw);padding:8px;background:#05070B;border-radius:44px;box-shadow:0 30px 60px rgba(0,0,0,.45);border:1px solid #4A5262}
+.fone img{display:block;width:100%;border-radius:36px}
+.fone:first-child{transform:rotate(-5deg);margin-right:-28px;z-index:1}
+.fone:last-child{transform:rotate(6deg);margin-top:56px}
+section{padding:72px 0}
+h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.8px;line-height:1.15;margin-bottom:10px}
+.sub{color:var(--muted);font-size:18px;margin-bottom:34px}
+.galeria{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(24px,calc((100vw - 1072px)/2)) 26px}
+.galeria a{flex:0 0 min(285px,72vw);scroll-snap-align:center}
+.galeria img{display:block;width:100%;border-radius:22px;box-shadow:0 12px 30px rgba(11,37,69,.16)}
+.cartoes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cartao{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.cartao h3{font-size:21px;margin-bottom:14px}
+.cartao ul{list-style:none}
+.cartao li{padding:11px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:15px}
+.st{flex:none;font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px}
+.pronto{background:var(--green);color:#fff}
+.parcial{background:#FBE8C3;color:#7A4B0A}
+.falta{background:#E2E8F0;color:#475569}
+.passos{background:var(--mint)}
+.trilha{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:p}
+.trilha figure{counter-increment:p;text-align:center}
+.trilha img{width:100%;max-width:230px;border-radius:30px;border:6px solid #05070B;box-shadow:0 14px 30px rgba(11,37,69,.18)}
+.trilha figcaption{margin-top:14px;font-weight:600}
+.trilha figcaption::before{content:counter(p) ". ";color:var(--green)}
+footer{background:#071A33;color:#C9D8EC;padding:40px 0;font-size:14px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.cartoes{grid-template-columns:1fr}.trilha{grid-template-columns:repeat(2,1fr)}section{padding:52px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="faixa">Versão de demonstração. O aplicativo ainda não está publicado nas lojas e as telas usam dados de exemplo.</div>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <div class="marca">
+        <img src="icone.png" alt="Ícone do aplicativo">
+        <div><strong>Câmara de Sinop</strong><span>Aplicativo para Android e iPhone</span></div>
+      </div>
+      <h1>A Câmara perto de você.</h1>
+      <p>Transparência, serviços ao cidadão, Portal do Servidor e registro das atividades do mandato em um só aplicativo.</p>
+      <div class="botoes">
+        <a href="#telas">Ver as telas</a>
+        <a href="#situacao">O que já está pronto</a>
+      </div>
+    </div>
+    <div class="celulares">
+      <div class="fone"><img src="telas/inicio.png" alt="Tela Início do aplicativo"></div>
+      <div class="fone"><img src="telas/parlamentar.png" alt="Tela Área Parlamentar"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="telas">
+  <div class="wrap">
+    <h2>Conheça o aplicativo</h2>
+    <p class="sub">Deslize para o lado. Toque em uma imagem para abri-la em tamanho completo.</p>
+  </div>
+  <div class="galeria">
+    <a href="imagens/loja-01-inicio.png"><img src="imagens/loja-01-inicio.png" alt="A Câmara perto de você: tela Início"></a>
+    <a href="imagens/loja-02-servicos.png"><img src="imagens/loja-02-servicos.png" alt="Atendimento ao seu alcance: Serviços ao cidadão"></a>
+    <a href="imagens/loja-03-camara.png"><img src="imagens/loja-03-camara.png" alt="Tudo sobre a Câmara: área legislativa"></a>
+    <a href="imagens/loja-04-parlamentar.png"><img src="imagens/loja-04-parlamentar.png" alt="O mandato, dia a dia: Área Parlamentar"></a>
+    <a href="imagens/loja-05-registrar.png"><img src="imagens/loja-05-registrar.png" alt="Anotou, está salvo: registro de atividade"></a>
+    <a href="imagens/loja-06-relatorio.png"><img src="imagens/loja-06-relatorio.png" alt="O mês inteiro organizado: relatório de atividades"></a>
+  </div>
+</section>
+
+<section class="passos">
+  <div class="wrap">
+    <h2>O relatório do mandato em quatro passos</h2>
+    <p class="sub">Fluxo que já funciona na demonstração, com os registros salvos no próprio aparelho.</p>
+    <div class="trilha">
+      <figure><img src="telas/parlamentar.png" alt="Resumo do mês"><figcaption>Veja o mês</figcaption></figure>
+      <figure><img src="telas/registrar.png" alt="Formulário de atividade"><figcaption>Registre a atividade</figcaption></figure>
+      <figure><img src="telas/relatorio.png" alt="Relatório agrupado por data"><figcaption>Acompanhe por data</figcaption></figure>
+      <figure><img src="telas/revisar.png" alt="Revisão do relatório"><figcaption>Revise o período</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="situacao">
+  <div class="wrap">
+    <h2>O que já está pronto</h2>
+    <p class="sub">Situação da demonstração em 03/12/2026.</p>
+    <div class="cartoes">
+      <div class="cartao">
+        <h3>Cidadão</h3>
+        <ul>
+          <li>Início e atalhos <span class="st parcial">Parcial</span></li>
+          <li>Câmara <span class="st parcial">Parcial</span></li>
+          <li>Serviços <span class="st parcial">Parcial</span></li>
+          <li>Consulta legislativa <span class="st falta">Só prévia</span></li>
+        </ul>
+      </div>
+      <div class="cartao">
+        <h3>Servidor</h3>
+        <ul>
+          <li>Portal do Servidor <span class="st falta">Só prévia</span></li>
+          <li>Relatório de ponto <span class="st falta">Só prévia</span></li>
+          <li>Contracheques <span class="st falta">Só prévia</span></li>
+          <li>Documentos de admissão <span class="st falta">Falta</span></li>
+        </ul>
+      </div>
+      <div class="cartao">
+        <h3>Parlamentar</h3>
+        <ul>
+          <li>Registro por data <span class="st pronto">Pronto (demo)</span></li>
+          <li>Relatório mensal <span class="st pronto">Pronto (demo)</span></li>
+          <li>Revisão <span class="st pronto">Pronto (demo)</span></li>
+          <li>Envio oficial e login <span class="st falta">Falta</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Câmara de Sinop · Material de demonstração do aplicativo. Capturas feitas no simulador do iPhone.</div>
+</footer>
+</body>
+</html>
